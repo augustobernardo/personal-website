@@ -9,7 +9,7 @@ const FACT_STYLES = [
 
 export function Security() {
   return (
-    <div className="inverse">
+    <div className="inverse overflow-x-clip">
       <section
         id="seguranca"
         aria-labelledby="seguranca-titulo"
