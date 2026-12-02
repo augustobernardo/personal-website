@@ -29,7 +29,6 @@ export function Contact() {
           </span>
         </a>
         <div className="mt-10 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-          <p className="font-bold">{profile.location}</p>
           <ul className="in-seq flex flex-wrap gap-3">
             <li>
               <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className={LINK}>

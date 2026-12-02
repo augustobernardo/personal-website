@@ -41,8 +41,8 @@ Style rules:
 | 2     | Hero + `#sobre`    | Bento: name card, live sticker, facts strip, blue About band                           |
 | 3     | `#projetos`        | One outlined card per project: blue title strip, status sticker, fragment, proof       |
 | 4     | `#experiencia`     | Heading and career-arc chips beside role cards; the current role has a yellow strip    |
-| 5     | `#seguranca`       | Inverse band: sticky column (fact stickers, heading, intro); live panel, recheck below |
-| 6     | `#stack`           | One outlined block, one row per group: group name beside its technology chips          |
+| 5     | `#stack`           | One outlined block, one row per group: group name beside its technology chips          |
+| 6     | `#seguranca`       | Inverse band: sticky column (fact stickers, heading, intro); live panel, recheck below |
 | 7     | `#contato`         | Blue band (deep tint in dark): heading, lead, the e-mail as a yellow card, links       |
 | 8     | Footer (`#rodape`) | Inverse band: name, live seal, back-to-top button, imprint                             |
 

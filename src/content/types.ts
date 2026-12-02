@@ -12,7 +12,6 @@ export type Profile = {
   specialty: string;
   facts: Fact[];
   tagline: string;
-  location: string;
   email: string;
   github: string;
   linkedin: string;

@@ -36,8 +36,6 @@ export const personJsonLd = {
   sameAs: [profile.github, profile.linkedin],
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Vila Velha",
-    addressRegion: "ES",
     addressCountry: "BR",
   },
   alumniOf: { "@type": "CollegeOrUniversity", name: "UniSales" },
