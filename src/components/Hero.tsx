@@ -81,9 +81,9 @@ export function Hero() {
           <SecurityStamp />
         </div>
         <div className="nb-card p-5 sm:p-6 lg:col-span-12">
-          <dl className="divide-y-2 divide-line lg:grid lg:grid-cols-3 lg:gap-x-8 lg:gap-y-5 lg:divide-y-0">
+          <dl className="divide-y-2 divide-line lg:grid lg:grid-cols-5 lg:gap-x-8 lg:gap-y-5 lg:divide-y-0">
             {profile.facts.map(({ label, value }) => (
-              <div key={label} className="grid gap-1 py-3 first:pt-0 last:pb-0 lg:py-0">
+              <div key={label} className="grid content-start gap-1 py-3 first:pt-0 last:pb-0 lg:py-0">
                 <dt className="text-[0.875rem] font-bold text-muted">{label}</dt>
                 <dd className="font-bold">{value}</dd>
               </div>
