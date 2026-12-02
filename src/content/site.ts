@@ -2,8 +2,8 @@ export const site = {
   nav: [
     { id: "projetos", label: "Projetos" },
     { id: "experiencia", label: "Experiência" },
-    { id: "seguranca", label: "Segurança" },
     { id: "stack", label: "Stack" },
+    { id: "seguranca", label: "Segurança" },
     { id: "contato", label: "Contato" },
   ],
   header: {
